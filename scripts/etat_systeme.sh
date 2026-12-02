@@ -1,4 +1,4 @@
-#!bin/bash
+#!/bin/bash
 if [[ $# -ne 1 ]]; then
     echo "Erreur : il faut un dossier en argument"
     exit 1
